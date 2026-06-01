@@ -60,3 +60,8 @@ streamlit run app.py
 ## 📦 Veri Seti
 
 [Roboflow - Hard Hat Detection](https://universe.roboflow.com/ravi-tej/hard-hat-d3xdl)
+
+## Geliştiriciler
+- Yağmur Meydanoğulları  
+- Vesile Nur Mert  
+- Hatice Nisa Tan
